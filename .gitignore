@@ -1,0 +1,24 @@
+# Secrets: never commit these
+.env
+*.env
+!.env.example
+
+# Generated images and videos
+outputs/*
+!outputs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# LoRA training photos and trained weights (big files, keep them on RunPod)
+lora/dataset/*
+!lora/dataset/.gitkeep
+*.safetensors
+
+# HyperFrames Reel projects (big media files and renders)
+reels/*/clip.*
+reels/*/renders/
+reels/*/node_modules/
