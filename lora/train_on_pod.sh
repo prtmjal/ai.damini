@@ -7,7 +7,8 @@ export HF_HOME=/workspace/hf
 TOOLKIT=$(dirname "$(find / -maxdepth 4 -name run.py -path '*ai-toolkit*' 2>/dev/null | head -1)")
 cd "$TOOLKIT" && python run.py /workspace/ai.damini/lora/train_damini.yaml
 mkdir -p /workspace/models/loras
-cp /workspace/lora-output/damini_v1/damini_v1.safetensors /workspace/models/loras/ && echo "LORA_DONE"
+NAME=$(grep -m1 'name:' /workspace/ai.damini/lora/train_damini.yaml | sed 's/.*"\(.*\)".*/\1/')
+cp /workspace/lora-output/$NAME/$NAME.safetensors /workspace/models/loras/ && echo "LORA_DONE"
 if command -v runpodctl >/dev/null; then
   runpodctl stop pod "$RUNPOD_POD_ID"
 else

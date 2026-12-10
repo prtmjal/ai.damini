@@ -3,7 +3,7 @@
 ---
 job: extension
 config:
-  name: "damini_v1"                    # name of the output file
+  name: "damini_v2"                    # name of the output file (v2: trained on the Kontext set)
   process:
     - type: "sd_trainer"
       training_folder: "/workspace/lora-output"
@@ -50,8 +50,8 @@ config:
         height: 1024
         prompts:
           - "[trigger], close-up portrait, smiling, cafe background"
-          - "[trigger], full body, walking on a beach at sunset"
-          - "[trigger], upper body, wearing a red saree, festive lights"
+          - "[trigger], full body, walking on a beach in daylight, yellow dress"
+          - "[trigger], upper body, wearing a red saree, temple courtyard"
         neg: ""
         seed: 42
         walk_seed: true
