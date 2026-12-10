@@ -32,3 +32,15 @@ See `lora/README.md`, step 3.
   `runpod/worker-comfyui:<version>-flux1-dev` image, so it runs on that endpoint as is.
   Loads Damini's face LoRA (`damini_v2.safetensors`, node 30) from the network volume
   attached to the endpoint, so start every prompt with `damini_v1`.
+
+- `kontext_swap.json`: FLUX Kontext with two photos. Puts Damini (second photo) into the
+  pose, outfit, room and light of a scene photo (first photo), for example a frame of a
+  reference video. Used to make the starting photo for motion transfer.
+- `animate.json`: Wan 2.2 Animate (14B fp8 + lightx2v speed-up LoRA). Damini copies the
+  moves of a reference video: it reads the body pose and face of each frame
+  (ComfyUI-WanAnimatePreprocess) and redraws them with Damini from a starting photo.
+  Runs on the **damini-video** endpoint (custom image `ghcr.io/prtmjal/damini-video-worker`,
+  built by `.github/workflows/video-worker.yml` from `docker/video-worker/`).
+  Use it through `python -m damini.animate dance.mp4 damini_start.png`, which cuts the
+  video into 5-second pieces, chains them and adds the sound back.
+  **Only use reference videos you own or have permission to use.**
