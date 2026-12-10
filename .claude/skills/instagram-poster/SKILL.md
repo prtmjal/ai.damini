@@ -11,8 +11,10 @@ posts must match `config/persona.md`. Read it before writing any prompt or capti
 ## Writing a post
 
 1. Agree on the idea with the user: the scene, the mood, and whether it is a photo or a Reel.
-2. Write the image or video prompt. Always include Damini's look from the persona
-   sheet (and her LoRA trigger word if it has one) so she looks the same every time.
+2. Write the image or video prompt. Start it with her LoRA trigger word (`damini_v1`,
+   see `lora/README.md`) so she looks the same every time. If the LoRA is not trained
+   yet, describe her look from the persona sheet instead. For videos, prefer
+   image-to-video from an approved photo so her face stays consistent.
 3. Write the caption in her voice: a hook in the first line, a short body, a call to
    action, and 5 to 15 relevant hashtags. Keep it under 2,200 characters.
 4. Show the prompt and caption to the user before generating anything.

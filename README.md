@@ -12,6 +12,8 @@ Code for running **Damini**, an AI influencer on Instagram:
 | --- | --- |
 | `config/persona.md` | Who Damini is, how she looks and talks. Fill this in first. |
 | `workflows/` | Your ComfyUI workflows for images and videos (see its README). |
+| `lora/` | How to train Damini's face LoRA so she looks the same in every post. |
+| `damini/make_dataset.py` | Makes the training photos for the LoRA on RunPod. |
 | `damini/generate.py` | Sends a workflow to RunPod and saves the result in `outputs/`. |
 | `damini/instagram.py` | Publishes a photo or Reel to Instagram. |
 | `.claude/skills/instagram-poster/` | The Claude skill that plans, captions and posts. |
@@ -32,7 +34,9 @@ Code for running **Damini**, an AI influencer on Instagram:
    (`runpod/worker-comfyui`) with the models you want, and copy its endpoint ID into `.env`.
    Guide: <https://docs.runpod.io/tutorials/serverless/comfyui>
 4. Export your ComfyUI workflows into `workflows/` (see `workflows/README.md`).
-5. For posting, Damini needs an Instagram **Professional** (Creator or Business)
+5. Train Damini's face LoRA so she stays the same person in every photo and video.
+   Follow the plain step-by-step guide in `lora/README.md`.
+6. For posting, Damini needs an Instagram **Professional** (Creator or Business)
    account and a Meta app with the content publishing permission. Put the access
    token and the Instagram account ID in `.env`.
 
@@ -40,10 +44,10 @@ Code for running **Damini**, an AI influencer on Instagram:
 
 ```bash
 # Make a photo
-python -m damini.generate image "Damini sipping chai on a Mumbai rooftop at golden hour"
+python -m damini.generate image "damini_v1, sipping chai on a Mumbai rooftop at golden hour"
 
 # Make a video
-python -m damini.generate video "Damini walking through a flower market, slow motion"
+python -m damini.generate video "damini_v1 walking through a flower market, slow motion"
 
 # Preview a post, then publish it (the file must be at a public URL)
 python -m damini.instagram image https://example.com/photo.jpg --caption "Chai o'clock" --dry-run

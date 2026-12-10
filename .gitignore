@@ -12,3 +12,8 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# LoRA training photos and trained weights (big files, keep them on RunPod)
+lora/dataset/*
+!lora/dataset/.gitkeep
+*.safetensors

@@ -1,0 +1,22 @@
+# One variation per line. The script adds Damini's look (lora/look.txt) to each one.
+# Mix angles, expressions, lighting and outfits so the LoRA learns her face, not one photo.
+close-up portrait, looking at the camera, soft daylight, neutral expression
+close-up portrait, warm smile, golden hour light
+three-quarter view, laughing, outdoor cafe background
+side profile, calm expression, window light
+headshot, plain white studio background, even lighting
+upper body, arms crossed, confident look, city street
+upper body, wearing a casual t-shirt, park in the background
+upper body, wearing a saree, festive evening lights
+full body, standing, wearing jeans and a jacket, studio background
+full body, walking, summer dress, beach at sunset
+sitting at a desk, looking up from a laptop, indoor lighting
+close-up, surprised expression, night city lights
+close-up, thoughtful look, overcast daylight
+upper body, wearing a hoodie, cozy room, lamp light
+three-quarter view, slight smile, hair tied back, gym outfit
+headshot, looking slightly away, bokeh background
+upper body, holding a coffee cup, morning light
+close-up, no makeup, natural skin, soft light
+upper body, formal blazer, office background
+full body, sitting on steps, casual outfit, afternoon light

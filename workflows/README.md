@@ -4,6 +4,7 @@ RunPod's ComfyUI worker runs whatever ComfyUI workflow you send it. Put two file
 
 - `image.json`: the workflow for photos
 - `video.json`: the workflow for videos
+- `dataset.json` (optional): a face-reference workflow for making LoRA training photos
 
 ## How to make one
 
@@ -18,3 +19,6 @@ RunPod's ComfyUI worker runs whatever ComfyUI workflow you send it. Put two file
 
 The models the workflow uses (checkpoint, LoRA, video model) must be installed
 on the RunPod endpoint, either baked into its Docker image or on a network volume.
+
+Once Damini's face LoRA is trained, add a LoRA loader node to these workflows.
+See `lora/README.md`, step 3.
