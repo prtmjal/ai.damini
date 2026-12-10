@@ -30,4 +30,5 @@ See `lora/README.md`, step 3.
   is on purpose: FLUX's default of 3.5 gives glossy, airbrushed "AI" skin, and
   2.0 to 2.5 looks much more like a real photo. It matches the models in RunPod's
   `runpod/worker-comfyui:<version>-flux1-dev` image, so it runs on that endpoint as is.
-  No face LoRA yet: add it after training (see `lora/README.md`).
+  Loads Damini's face LoRA (`damini_v1.safetensors`, node 30) from the network volume
+  attached to the endpoint, so start every prompt with `damini_v1`.

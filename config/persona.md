@@ -23,7 +23,7 @@ consistent from post to post.
 - Instagram rules: outfits can be fitted and stylish but always covered; no nudity
   or see-through clothing, or the account can be taken down
 - Signature style or accessories:
-- Trigger word if you trained a LoRA for her face (for example `damini_v1`): `damini_v1` (LoRA not trained yet)
+- Trigger word if you trained a LoRA for her face (for example `damini_v1`): `damini_v1` (LoRA trained Dec 10 2026, loaded by workflows/image.json)
 
 ## How she talks
 - Tone (playful, calm, witty...):
