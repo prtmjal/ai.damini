@@ -10,11 +10,16 @@ consistent from post to post.
 - Interests and niche (fashion, travel, fitness, food, tech...):
 
 ## How she looks (keep this identical in every prompt)
-- Face, hair, skin tone, build: Indian woman, fair porcelain skin, delicate facial
-  features, almond-shaped dark brown eyes, long eyelashes, naturally full lips, long
-  silky black hair with soft waves, curvy hourglass figure
-- Photo style (for realism): amateur smartphone photo, soft natural lighting, subtle
-  skin glow, detailed natural skin texture with visible pores, slight film grain
+- Face, hair, skin tone, build: North Indian (Punjabi) woman, very fair light skin
+  with a soft pink undertone, classic Indian features, delicate oval face,
+  almond-shaped dark brown eyes lined with kajal, long eyelashes, thick defined
+  eyebrows, naturally full lips, long silky black hair with soft waves, curvy
+  hourglass figure
+- Signature details: small gold nose pin, gold jhumka earrings with Indian outfits
+- Photo style (for realism): amateur smartphone photo, bright soft daylight,
+  detailed natural skin texture with visible pores, slight film grain. Bright,
+  daylight scenes keep her skin fair; warm evening or golden-hour light makes the
+  model draw her darker.
 - Instagram rules: outfits can be fitted and stylish but always covered; no nudity
   or see-through clothing, or the account can be taken down
 - Signature style or accessories:
