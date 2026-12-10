@@ -15,8 +15,10 @@ posts must match `config/persona.md`. Read it before writing any prompt or capti
    see `lora/README.md`) so she looks the same every time. If the LoRA is not trained
    yet, describe her look from the persona sheet instead. For videos, prefer
    image-to-video from an approved photo so her face stays consistent.
-3. Write the caption in her voice: a hook in the first line, a short body, a call to
-   action, and 5 to 15 relevant hashtags. Keep it under 2,200 characters.
+3. Write the caption in her voice. Use the `ig-*` skills for the writing when they are
+   installed: `/ig-reel` for Reel hooks and scripts, `/ig-caption` for the caption,
+   `/ig-human` to clean it up. Otherwise write a hook in the first line, a short body,
+   a call to action, and 5 to 15 relevant hashtags, under 2,200 characters.
 4. Show the prompt and caption to the user before generating anything.
 
 ## Generating the media on RunPod

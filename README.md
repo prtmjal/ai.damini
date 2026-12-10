@@ -4,7 +4,7 @@ Code for running **Damini**, an AI influencer on Instagram:
 
 1. **Generate** photos and videos of Damini on [RunPod](https://www.runpod.io/) (ComfyUI on RunPod Serverless).
 2. **Post** them to Instagram with Meta's official Graph API.
-3. **Let Claude help** through the Instagram agent skill in `.claude/skills/instagram-poster/`.
+3. **Let Claude help** through the Claude skills in `.claude/skills/`: the Instagram agent skill pack writes the content, and `instagram-poster` makes the media and posts it.
 
 ## What is in here
 
@@ -16,7 +16,9 @@ Code for running **Damini**, an AI influencer on Instagram:
 | `damini/make_dataset.py` | Makes the training photos for the LoRA on RunPod. |
 | `damini/generate.py` | Sends a workflow to RunPod and saves the result in `outputs/`. |
 | `damini/instagram.py` | Publishes a photo or Reel to Instagram. |
-| `.claude/skills/instagram-poster/` | The Claude skill that plans, captions and posts. |
+| `.claude/skills/instagram-poster/` | The Claude skill that makes Damini's media and posts it. |
+| `.claude/skills/ig-*` | The Instagram agent skill pack (13 skills that write Reels, captions, plans and more). See `.claude/skills/README.md`. |
+| `config/voice.md` | Damini's Instagram voice, read by the `ig-*` skills. |
 | `outputs/` | Generated files. Not saved to git. |
 
 ## Setup
