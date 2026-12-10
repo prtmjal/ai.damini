@@ -13,7 +13,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from .runpod_client import load_workflow, run_job, save_outputs
+from .runpod_client import image_input, load_workflow, run_job, save_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULTS = {
@@ -31,6 +31,7 @@ def main() -> None:
     parser.add_argument("--workflow", help="Use a different ComfyUI workflow file")
     parser.add_argument("--seed", type=int, help="Fix the seed to repeat a result")
     parser.add_argument("--out", default=str(ROOT / "outputs"), help="Where to save the files")
+    parser.add_argument("--image", help="Starting photo (needed for video: the video begins from this photo of Damini)")
     args = parser.parse_args()
 
     env_name, default_workflow = DEFAULTS[args.kind]
@@ -44,7 +45,16 @@ def main() -> None:
 
     seed = args.seed if args.seed is not None else random.randint(0, 2**32 - 1)
     workflow = load_workflow(workflow_path, args.prompt, args.negative, seed)
-    output = run_job(endpoint_id, workflow)
+    images = None
+    if args.image:
+        start = image_input(args.image, "start" + Path(args.image).suffix.lower())
+        for node in workflow.values():
+            if node.get("class_type") == "LoadImage":
+                node["inputs"]["image"] = start["name"]
+        images = [start]
+    elif any(n.get("class_type") == "LoadImage" for n in workflow.values()):
+        raise SystemExit("This workflow starts from a photo. Pass one with --image path/to/photo.png")
+    output = run_job(endpoint_id, workflow, timeout_s=1800, images=images)
     for path in save_outputs(output, args.out):
         print(f"Saved {path}")
 
