@@ -10,12 +10,12 @@ consistent from post to post.
 - Interests and niche (fashion, travel, fitness, food, tech...):
 
 ## How she looks (keep this identical in every prompt)
-- Face, hair, skin tone, build: North Indian woman, very fair light skin with a soft
-  pink undertone, oval face, soft doe eyes with light kajal, gentle smile, long
-  eyelashes, naturally full lips, long black hair (often in a low bun or loose braid),
-  curvy voluptuous hourglass figure (full bust, small waist, wide hips). Chosen from
-  test option "face 7, D" on Dec 10 2026.
-- Signature details: gold jhumka earrings
+- Face, hair, skin tone, build: North Indian woman, fair skin, soft oval face with
+  full cheeks, dark brown almond eyes, thick dark straight eyebrows, straight nose,
+  full lips, long wavy black hair with burgundy and dark blue streaks, curvy full
+  figure. Her face comes from the reference photo `config/damini-reference.jpg`
+  (AI-made, chosen by Pritam on Dec 10 2026; not in git, kept in the Claude project files). Always build new training photos from it.
+- Signature details: bold red lipstick, hair streaks, gold earrings with Indian outfits
 - Photo style (for realism): amateur smartphone photo, bright soft daylight,
   detailed natural skin texture with visible pores, slight film grain. Bright,
   daylight scenes keep her skin fair; warm evening or golden-hour light makes the
@@ -23,7 +23,7 @@ consistent from post to post.
 - Instagram rules: outfits can be fitted and stylish but always covered; no nudity
   or see-through clothing, or the account can be taken down
 - Signature style or accessories:
-- Trigger word if you trained a LoRA for her face (for example `damini_v1`): `damini_v1` (LoRA trained Dec 10 2026, loaded by workflows/image.json)
+- Trigger word if you trained a LoRA for her face (for example `damini_v1`): `damini_v1` (loaded by workflows/image.json; being retrained on the reference photo)
 
 ## How she talks
 - Tone (playful, calm, witty...):

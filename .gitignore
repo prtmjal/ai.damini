@@ -22,3 +22,4 @@ lora/dataset/*
 reels/*/clip.*
 reels/*/renders/
 reels/*/node_modules/
+config/damini-reference.jpg
