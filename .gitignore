@@ -17,3 +17,8 @@ venv/
 lora/dataset/*
 !lora/dataset/.gitkeep
 *.safetensors
+
+# HyperFrames Reel projects (big media files and renders)
+reels/*/clip.*
+reels/*/renders/
+reels/*/node_modules/

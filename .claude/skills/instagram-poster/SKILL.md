@@ -28,6 +28,11 @@ python -m damini.generate image "<prompt>"
 python -m damini.generate video "<prompt>"
 ```
 
+For a finished Reel with titles and captions, build it with
+`python -m damini.reel <clip> --name <name>` and edit it with the HyperFrames skills
+(see `video/README.md`). Only download outside footage with `damini.fetch` when the
+user confirms they have the rights to it.
+
 Files are saved in `outputs/`. Show the user the result and ask if it is good
 before posting. If it is not, adjust the prompt and try again.
 

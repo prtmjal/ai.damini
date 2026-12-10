@@ -4,7 +4,8 @@ Code for running **Damini**, an AI influencer on Instagram:
 
 1. **Generate** photos and videos of Damini on [RunPod](https://www.runpod.io/) (ComfyUI on RunPod Serverless).
 2. **Post** them to Instagram with Meta's official Graph API.
-3. **Let Claude help** through the Claude skills in `.claude/skills/`: the Instagram agent skill pack writes the content, and `instagram-poster` makes the media and posts it.
+3. **Edit** clips into finished Reels with yt-dlp, Whisper and HyperFrames.
+4. **Let Claude help** through the Claude skills in `.claude/skills/`: the Instagram agent skill pack writes the content, and `instagram-poster` makes the media and posts it.
 
 ## What is in here
 
@@ -15,6 +16,8 @@ Code for running **Damini**, an AI influencer on Instagram:
 | `lora/` | How to train Damini's face LoRA so she looks the same in every post. |
 | `damini/make_dataset.py` | Makes the training photos for the LoRA on RunPod. |
 | `damini/generate.py` | Sends a workflow to RunPod and saves the result in `outputs/`. |
+| `video/README.md` | The video editing stack: yt-dlp, Whisper captions, HyperFrames Reels. |
+| `damini/fetch.py`, `transcribe.py`, `reel.py` | Download footage, transcribe it, and start a HyperFrames Reel. |
 | `damini/instagram.py` | Publishes a photo or Reel to Instagram. |
 | `.claude/skills/instagram-poster/` | The Claude skill that makes Damini's media and posts it. |
 | `.claude/skills/ig-*` | The Instagram agent skill pack (13 skills that write Reels, captions, plans and more). See `.claude/skills/README.md`. |
@@ -38,7 +41,8 @@ Code for running **Damini**, an AI influencer on Instagram:
 4. Export your ComfyUI workflows into `workflows/` (see `workflows/README.md`).
 5. Train Damini's face LoRA so she stays the same person in every photo and video.
    Follow the plain step-by-step guide in `lora/README.md`.
-6. For posting, Damini needs an Instagram **Professional** (Creator or Business)
+6. For video editing (captions, titles, cuts), follow `video/README.md`.
+7. For posting, Damini needs an Instagram **Professional** (Creator or Business)
    account and a Meta app with the content publishing permission. Put the access
    token and the Instagram account ID in `.env`.
 
