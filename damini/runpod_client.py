@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import base64
 import json
+import mimetypes
 import os
 import time
 import uuid
@@ -45,7 +46,7 @@ def load_workflow(path: str | Path, prompt: str, negative: str = "", seed: int |
 def image_input(path: str | Path, name: str | None = None) -> dict:
     """Package a local image so the workflow's LoadImage node can use it under `name`."""
     path = Path(path)
-    mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+    mime = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
     data = base64.b64encode(path.read_bytes()).decode()
     return {"name": name or path.name, "image": f"data:{mime};base64,{data}"}
 
