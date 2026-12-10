@@ -1,0 +1,43 @@
+# One variation per line, used by damini/make_from_reference.py with FLUX Kontext.
+# Each line describes the new photo; the script adds "keep her exact face" automatically.
+# Keep outfits covered (Instagram rules) and vary angle, expression, light and place.
+close-up portrait, looking straight at the camera, soft daylight, neutral expression, plain light grey wall
+close-up portrait, warm genuine smile showing teeth, bright morning light by a window
+close-up portrait, laughing with eyes slightly closed, outdoor cafe in daylight
+side profile, calm expression, looking to the left, soft window light
+three-quarter view, slight smile, head turned to the right, golden afternoon light
+headshot on a plain white studio background, even soft lighting, natural makeup with nude lipstick
+headshot, looking slightly up, overcast daylight, no makeup, natural skin
+upper body, arms crossed, confident look, wearing a fitted navy blazer, busy city street
+upper body, wearing a fitted black t-shirt, sitting in a park with green trees behind
+upper body, wearing an elegant red silk saree with a full-sleeve blouse, gold jhumka earrings, festive courtyard in daytime
+upper body, wearing a pastel pink chikankari kurta, old haveli steps in bright daylight
+full body, standing, wearing fitted blue jeans and a white shirt, plain studio background
+full body, walking towards the camera, wearing a fitted knee-length yellow sundress, beach in bright morning light
+full body, sitting on stone steps, wearing a fitted emerald green kurta and white churidar, afternoon light
+sitting at a desk, looking up from a laptop, wearing a cream sweater, bright home office
+upper body, holding a coffee cup with both hands, wearing a beige knit sweater, cosy cafe, morning light
+close-up, surprised expression with raised eyebrows, bright city street in daylight
+close-up, thoughtful look, chin resting on her hand, soft overcast light
+upper body, wearing a fitted grey hoodie, cosy bedroom, daylight from a window
+three-quarter view, hair tied back in a ponytail, wearing a fitted full-coverage gym top and leggings, bright gym
+upper body, wearing a black off-shoulder top, rooftop at sunset, warm light on her face
+upper body, wearing a white linen shirt, standing by the sea, wind in her hair, bright daylight
+upper body, wearing a maroon lehenga with a full blouse and dupatta, wedding decorations in daytime
+full body, wearing a fitted black evening dress below the knee, elegant hotel lobby
+close-up, playful wink, wearing small gold hoop earrings, bright daylight
+three-quarter view, looking over her shoulder at the camera, wearing a fitted white kurti, market street in Jaipur
+upper body, reading a book, wearing a lavender cardigan, library with warm lamps
+close-up portrait from a slightly low angle, confident smile, blue sky behind her
+upper body, wearing a denim jacket over a white t-shirt, graffiti wall, afternoon light
+full body, sitting on a sofa with legs folded, wearing a fitted lounge set, bright living room
+close-up, eyes looking down, gentle smile, soft side light, plain beige background
+upper body, wearing a mustard yellow saree with a full-sleeve blouse, flower market in morning light
+three-quarter view, holding shopping bags, wearing a fitted floral midi dress, mall in daytime
+close-up portrait, wearing a red bindi and gold earrings, soft daylight, calm expression
+upper body, taking a mirror selfie with a phone, wearing a fitted black top, bright bedroom
+full body, walking in the rain with an umbrella, wearing a trench coat, city street
+upper body, cooking in a bright kitchen, wearing a fitted green t-shirt, smiling
+close-up, wearing sunglasses pushed up on her head, smiling, beach cafe in daylight
+upper body, wearing a fitted white formal shirt and black trousers, modern office, daylight
+three-quarter view, sitting at a candle-lit restaurant table, wearing a fitted wine-red dress, warm light

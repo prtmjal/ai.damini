@@ -1,22 +1,23 @@
 # One variation per line. The script adds Damini's look (lora/look.txt) to each one.
 # Mix angles, expressions, lighting and outfits so the LoRA learns her face, not one photo.
+# Keep scenes bright (daylight keeps her skin fair) and outfits fitted but covered (Instagram rules).
 close-up portrait, looking at the camera, soft daylight, neutral expression
-close-up portrait, warm smile, golden hour light
+close-up portrait, warm smile, bright morning light
 three-quarter view, laughing, outdoor cafe background
 side profile, calm expression, window light
 headshot, plain white studio background, even lighting
 upper body, arms crossed, confident look, city street
-upper body, wearing a casual t-shirt, park in the background
-upper body, wearing a saree, festive evening lights
-full body, standing, wearing jeans and a jacket, studio background
-full body, walking, summer dress, beach at sunset
-sitting at a desk, looking up from a laptop, indoor lighting
-close-up, surprised expression, night city lights
+upper body, wearing a fitted casual t-shirt, park in the background
+upper body, wearing a fitted silk saree with a full-sleeve blouse, bright daytime festive courtyard
+full body, standing, wearing fitted jeans and a jacket, studio background
+full body, walking, fitted knee-length summer dress, beach in bright morning light
+sitting at a desk, looking up from a laptop, bright window daylight
+close-up, surprised expression, bright city street in daylight
 close-up, thoughtful look, overcast daylight
-upper body, wearing a hoodie, cozy room, lamp light
-three-quarter view, slight smile, hair tied back, gym outfit
+upper body, wearing a fitted hoodie, cozy room, daylight from a window
+three-quarter view, slight smile, hair tied back, fitted full-coverage gym outfit with leggings
 headshot, looking slightly away, bokeh background
 upper body, holding a coffee cup, morning light
 close-up, no makeup, natural skin, soft light
-upper body, formal blazer, office background
+upper body, fitted formal blazer over a top, office background
 full body, sitting on steps, casual outfit, afternoon light

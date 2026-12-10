@@ -1,0 +1,16 @@
+{
+  "1": {"class_type": "LoadImage", "inputs": {"image": "reference.png"}, "_meta": {"title": "Reference photo of Damini"}},
+  "2": {"class_type": "FluxKontextImageScale", "inputs": {"image": ["1", 0]}},
+  "3": {"class_type": "VAEEncode", "inputs": {"pixels": ["2", 0], "vae": ["10", 0]}},
+  "6": {"class_type": "CLIPTextEncode", "inputs": {"text": "{{PROMPT}}", "clip": ["11", 0]}, "_meta": {"title": "Edit instruction"}},
+  "7": {"class_type": "ReferenceLatent", "inputs": {"conditioning": ["6", 0], "latent": ["3", 0]}},
+  "8": {"class_type": "FluxGuidance", "inputs": {"guidance": 2.5, "conditioning": ["7", 0]}},
+  "9": {"class_type": "ConditioningZeroOut", "inputs": {"conditioning": ["6", 0]}},
+  "10": {"class_type": "VAELoader", "inputs": {"vae_name": "ae.safetensors"}},
+  "11": {"class_type": "DualCLIPLoader", "inputs": {"clip_name1": "t5xxl_fp8_e4m3fn.safetensors", "clip_name2": "clip_l.safetensors", "type": "flux"}},
+  "12": {"class_type": "UNETLoader", "inputs": {"unet_name": "flux1-dev-kontext_fp8_scaled.safetensors", "weight_dtype": "default"}},
+  "13": {"class_type": "EmptySD3LatentImage", "inputs": {"width": 880, "height": 1184, "batch_size": 1}, "_meta": {"title": "Size (portrait)"}},
+  "14": {"class_type": "KSampler", "inputs": {"model": ["12", 0], "positive": ["8", 0], "negative": ["9", 0], "latent_image": ["13", 0], "seed": "{{SEED}}", "steps": 24, "cfg": 1.0, "sampler_name": "euler", "scheduler": "simple", "denoise": 1.0}, "_meta": {"title": "Seed"}},
+  "15": {"class_type": "VAEDecode", "inputs": {"samples": ["14", 0], "vae": ["10", 0]}},
+  "16": {"class_type": "SaveImage", "inputs": {"filename_prefix": "damini_kontext", "images": ["15", 0]}}
+}
