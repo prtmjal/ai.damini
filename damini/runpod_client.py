@@ -9,6 +9,7 @@ import base64
 import json
 import os
 import time
+import uuid
 from pathlib import Path
 
 import requests
@@ -72,7 +73,8 @@ def save_outputs(output: dict, out_dir: str | Path) -> list[Path]:
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     saved: list[Path] = []
-    stamp = time.strftime("%Y%m%d-%H%M%S")
+    # A short random tag keeps files apart when several jobs finish in the same second.
+    stamp = f"{time.strftime('%Y%m%d-%H%M%S')}-{uuid.uuid4().hex[:6]}"
     items = output.get("images", []) + output.get("videos", []) + output.get("gifs", [])
     for i, item in enumerate(items):
         name = item.get("filename") or f"output-{i}.png"

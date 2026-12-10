@@ -10,12 +10,12 @@ consistent from post to post.
 - Interests and niche (fashion, travel, fitness, food, tech...):
 
 ## How she looks (keep this identical in every prompt)
-- Face, hair, skin tone, build: North Indian (Punjabi) woman, very fair light skin
-  with a soft pink undertone, classic Indian features, delicate oval face,
-  almond-shaped dark brown eyes lined with kajal, long eyelashes, thick defined
-  eyebrows, naturally full lips, long silky black hair with soft waves, curvy
-  hourglass figure
-- Signature details: small gold nose pin, gold jhumka earrings with Indian outfits
+- Face, hair, skin tone, build: North Indian woman, very fair light skin with a soft
+  pink undertone, oval face, soft doe eyes with light kajal, gentle smile, long
+  eyelashes, naturally full lips, long black hair (often in a low bun or loose braid),
+  curvy voluptuous hourglass figure (full bust, small waist, wide hips). Chosen from
+  test option "face 7, D" on Dec 10 2026.
+- Signature details: gold jhumka earrings
 - Photo style (for realism): amateur smartphone photo, bright soft daylight,
   detailed natural skin texture with visible pores, slight film grain. Bright,
   daylight scenes keep her skin fair; warm evening or golden-hour light makes the
