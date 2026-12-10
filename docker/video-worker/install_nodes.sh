@@ -15,16 +15,16 @@ mkdir -p /comfyui/models/detection
 from huggingface_hub import list_repo_files, hf_hub_download
 import shutil, os
 dst = "/comfyui/models/detection"
-for repo in ["Wan-AI/Wan2.2-Animate-14B", "Kijai/vitpose_comfy", "JunkyByte/easy_ViTPose"]:
+for repo in ["Wan-AI/Wan2.2-Animate-14B", "Kijai/vitpose_comfy"]:
     try:
         files = list_repo_files(repo)
-        print("REPO", repo, [f for f in files if f.endswith((".onnx", ".data", ".pth"))][:60])
+        print("REPO", repo, files[:80])
     except Exception as e:
         print("REPO", repo, "ERR", e); continue
     for f in files:
         base = os.path.basename(f)
         want = (repo.startswith("Wan-AI") and f.startswith("process_checkpoint/det/") and f.endswith(".onnx")) or \
-               (repo == "Kijai/vitpose_comfy" and "wholebody" in f.lower() and (f.endswith(".onnx") or f.endswith(".data")) and ("_l_" in f.lower() or "-l-" in f.lower() or "large" in f.lower() or "vitpose_h" in f.lower() or "vitpose-h" in f.lower()))
+               (repo == "Kijai/vitpose_comfy" and f.startswith("onnx/"))
         if want:
             p = hf_hub_download(repo, f)
             shutil.copy(p, os.path.join(dst, base)); print("GOT", repo, f)
