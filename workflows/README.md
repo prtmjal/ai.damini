@@ -22,3 +22,10 @@ on the RunPod endpoint, either baked into its Docker image or on a network volum
 
 Once Damini's face LoRA is trained, add a LoRA loader node to these workflows.
 See `lora/README.md`, step 3.
+
+## What's here now
+
+- `image.json`: FLUX.1 dev text-to-image, 1024x1280 (4:5 portrait for Instagram),
+  25 steps, guidance 3.5. It matches the models in RunPod's
+  `runpod/worker-comfyui:<version>-flux1-dev` image, so it runs on that endpoint as is.
+  No face LoRA yet: add it after training (see `lora/README.md`).
